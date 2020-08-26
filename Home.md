@@ -8,4 +8,8 @@ Get DocuSign working in the demo environment https://admindemo.docusign.com/ usi
 
 2. Make sure your sender/service account is in DocuSign, and if not then add them.
 
-3. Get consent from the sender account. This only needs to be done once.  Login as the sender account and craft a url as described in step1 of the JWT instructions document.
+3. Get consent from the sender account. This only needs to be done once.  Login as the sender account and craft a url as described in step1 of the JWT instructions document, then click Accept on the consent screen.
+
+4. Get user and account info. This is a bit tricky but just follow the instructions at https://developers.docusign.com/esign-rest-api/guides/authentication/oauth2-code-grant.  From the userinfo endpoint response at the end, you'll need to grab the accountID (our docusign account), baseURL (For api calls) and your user's SUB (the userID of the sender account).
+
+5. Now you are ready to send!  Using JWT auth and your private key, along with the info you grabbed above, you can make all the calls your heart desires.
