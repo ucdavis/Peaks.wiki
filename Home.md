@@ -13,3 +13,7 @@ Get DocuSign working in the demo environment https://admindemo.docusign.com/ usi
 4. Get user and account info. This is a bit tricky but just follow the instructions at https://developers.docusign.com/esign-rest-api/guides/authentication/oauth2-code-grant.  From the userinfo endpoint response at the end, you'll need to grab the accountID (our docusign account), baseURL (For api calls) and your user's SUB (the userID of the sender account).
 
 5. Now you are ready to send!  Using JWT auth and your private key, along with the info you grabbed above, you can make all the calls your heart desires.
+
+
+## Spaces
+File share: \\trek-1.ucdavis.edu\SATA_LUSIDEPOT_CIFS\prod\get\keas 
