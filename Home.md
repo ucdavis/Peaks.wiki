@@ -16,4 +16,4 @@ Get DocuSign working in the demo environment https://admindemo.docusign.com/ usi
 
 
 ## Spaces
-File share: \\trek-1.ucdavis.edu\SATA_LUSIDEPOT_CIFS\prod\get\keas 
+File share: \\yonder.ucdavis.edu\GFS_SATA_LUSIDEPOT_CIFS\prod\get\keas
