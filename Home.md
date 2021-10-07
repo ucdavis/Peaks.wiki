@@ -1,6 +1,6 @@
 Welcome to the Peaks wiki!
 
-## DocuSign Setup Information
+## DocuSign Setup Information (General)
 
 Get DocuSign working in the demo environment https://admindemo.docusign.com/ using the following steps. Once everything works you'll need to submit the application for review, pass, and then promote to production, where you'll have to redo the following steps with production keys and accounts.
 
@@ -14,6 +14,17 @@ Get DocuSign working in the demo environment https://admindemo.docusign.com/ usi
 
 5. Now you are ready to send!  Using JWT auth and your private key, along with the info you grabbed above, you can make all the calls your heart desires.
 
+## Adding new DocuSign Accounts
+
+1. Have someone add the `caes-peaks-docusign@ou.ad3.ucdavis.edu` user to their account/instance with `Bulk Sender` rights.
+
+1. Login to https://outlook.office365.com/ with the `caes-peaks-docusign@ou.ad3.ucdavis.edu` and approve the invitation to the new account.
+
+1. Create a sample template as the peaks account for testing.
+
+1. Now we need to call the DocuSign API and ultimately get the user's account id and baseURL for the new account/instance.  To do that, follow the instructions at https://developers.docusign.com/esign-rest-api/guides/authentication/oauth2-code-grant, all info you need is in 1pass.
+
+1. ???
 
 ## Spaces
 File share: \\yonder.ucdavis.edu\GFS_SATA_LUSIDEPOT_CIFS\prod\get\keas
