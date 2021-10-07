@@ -22,9 +22,11 @@ Get DocuSign working in the demo environment https://admindemo.docusign.com/ usi
 
 1. Create a sample template as the peaks account for testing.
 
+1. This might be all you need to do -- use the API to verify the accounts that are available under our parent `sub`.  If not, continue:
+
 1. Now we need to call the DocuSign API and ultimately get the user's account id and baseURL for the new account/instance.  To do that, follow the instructions at https://developers.docusign.com/esign-rest-api/guides/authentication/oauth2-code-grant, all info you need is in 1pass.
 
-1. ???
+1. Ensure when you called the user-info endpoint above you see the newly created account.  Now you should be ready to send.  PEAKS may need a restart to ensure it sees the new docusign user.
 
 ## Spaces
 File share: \\yonder.ucdavis.edu\GFS_SATA_LUSIDEPOT_CIFS\prod\get\keas
