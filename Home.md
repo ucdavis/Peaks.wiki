@@ -28,5 +28,21 @@ Get DocuSign working in the demo environment https://admindemo.docusign.com/ usi
 
 1. Ensure when you called the user-info endpoint above you see the newly created account.  Now you should be ready to send.  PEAKS may need a restart to ensure it sees the new docusign user.
 
+Notes on using docusign API in above steps
+Get auth code
+```
+https://account.docusign.com/oauth/auth?response_type=code&scope=signature&client_id=<integration key from 1pass>&state=a39fh23hnf23&redirect_uri=https://peaks.ucdavis.edu/ds/callback
+```
+
+Get token
+```
+curl --location --request POST 'https://account.docusign.com/oauth/token' \
+--header 'Authorization: Basic <Integration+Secret BtoA from 1pass>' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--data-urlencode 'grant_type=authorization_code' \
+--data-urlencode 'code=<previous step code, good for 2 minutes>'
+```
+
+
 ## Spaces
 File share: \\yonder.ucdavis.edu\GFS_SATA_LUSIDEPOT_CIFS\prod\get\keas
